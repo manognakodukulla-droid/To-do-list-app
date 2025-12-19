@@ -1,12 +1,26 @@
-# TO-DO-LIST
+# To-Do List App
 
-TO-DO-LIST (Made using HTML5 CSS3 and JavaScript)
+A simple web-based To-Do List application built using HTML, CSS, and JavaScript. 
+The app allows users to add, mark, and delete tasks, helping them organize daily activities efficiently.
 
-You can see the website live at: https://5codeman.github.io/TO-DO-LIST/
+## Features
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks from the list
+- Stores tasks using browser localStorage
+- Tasks persist even after page refresh
+- Clean and responsive user interface
 
-ABOUT THIS PROJECT-:
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-  1. In this project i have created a simple to-do app using HTML CSS and JavaScript.
-  2. Built a To-Do List application to make a list of daily works written down in one place.
-  3. Implemented functionalities like add task, remove task, filter tasks and also mark tasks as done.
- 
+## How to Use
+1. Enter a task in the input field.
+2. Click the Add button to add the task.
+3. Click on a task to mark it as completed.
+4. Delete tasks when they are no longer needed.
+
+## Project Purpose
+This project was created to practice JavaScript DOM manipulation, event handling, and basic state management using localStorage.
